@@ -1,0 +1,51 @@
+image,dataset_label,predicted_class_id,predicted_class,confidence,top5,status
+image_001.jpg,0,281,tabby,0.4059552848339081,tabby (0.405955) | Egyptian cat (0.260944) | tiger cat (0.076688) | lynx (0.018617) | mouse (0.018465),SUCCESS
+image_002.jpg,1,242,boxer,0.5696268677711487,boxer (0.569627) | bull mastiff (0.257069) | American Staffordshire terrier (0.065540) | French bulldog (0.061893) | Staffordshire bullterrier (0.012796),SUCCESS
+image_003.jpg,2,180,American Staffordshire terrier,0.3973813056945801,American Staffordshire terrier (0.397381) | Weimaraner (0.115035) | Great Dane (0.068712) | Ibizan hound (0.066404) | Labrador retriever (0.042096),SUCCESS
+image_004.jpg,3,161,basset,0.9800878167152405,basset (0.980088) | beagle (0.009796) | Walker hound (0.007458) | Welsh springer spaniel (0.002164) | English foxhound (0.000284),SUCCESS
+image_005.jpg,4,162,beagle,0.8808558583259583,beagle (0.880856) | English foxhound (0.035204) | Walker hound (0.013642) | redbone (0.010456) | Rhodesian ridgeback (0.008561),SUCCESS
+image_006.jpg,5,281,tabby,0.44544681906700134,tabby (0.445447) | Egyptian cat (0.152591) | tiger cat (0.082127) | quilt (0.046245) | space heater (0.025487),SUCCESS
+image_007.jpg,6,259,Pomeranian,0.2029092013835907,Pomeranian (0.202909) | papillon (0.195509) | Persian cat (0.091449) | Angora (0.085452) | Shih-Tzu (0.057139),SUCCESS
+image_008.jpg,7,223,schipperke,0.1692194938659668,schipperke (0.169219) | black-footed ferret (0.106149) | Siamese cat (0.090720) | Egyptian cat (0.063300) | space heater (0.049992),SUCCESS
+image_009.jpg,8,852,tennis ball,0.9700867533683777,tennis ball (0.970087) | boxer (0.021974) | Walker hound (0.001878) | German short-haired pointer (0.000997) | Boston bull (0.000852),SUCCESS
+image_010.jpg,9,283,Persian cat,0.6527623534202576,Persian cat (0.652762) | lynx (0.174789) | Egyptian cat (0.060142) | Siamese cat (0.037720) | tabby (0.028239),SUCCESS
+image_011.jpg,10,268,Mexican hairless,0.8946442008018494,Mexican hairless (0.894644) | toy terrier (0.039839) | Chihuahua (0.034199) | miniature pinscher (0.013793) | Italian greyhound (0.006360),SUCCESS
+image_012.jpg,11,285,Egyptian cat,0.8002898097038269,Egyptian cat (0.800290) | tabby (0.124076) | tiger cat (0.073392) | lynx (0.000608) | laptop (0.000173),SUCCESS
+image_013.jpg,12,219,cocker spaniel,0.9606136679649353,cocker spaniel (0.960614) | clumber (0.020941) | miniature poodle (0.005609) | golden retriever (0.002742) | toy poodle (0.001589),SUCCESS
+image_014.jpg,13,212,English setter,0.9689038991928101,English setter (0.968904) | Welsh springer spaniel (0.011348) | bluetick (0.010979) | Brittany spaniel (0.002386) | English springer (0.002274),SUCCESS
+image_015.jpg,14,236,Doberman,0.2597205936908722,Doberman (0.259721) | Great Dane (0.247798) | Weimaraner (0.155126) | German short-haired pointer (0.140277) | American Staffordshire terrier (0.036233),SUCCESS
+image_016.jpg,15,257,Great Pyrenees,0.9569101929664612,Great Pyrenees (0.956910) | Samoyed (0.020787) | kuvasz (0.017149) | Maltese dog (0.000629) | Pekinese (0.000597),SUCCESS
+image_017.jpg,16,200,Tibetan terrier,0.39600884914398193,Tibetan terrier (0.396009) | miniature schnauzer (0.236833) | Shih-Tzu (0.069385) | silky terrier (0.058857) | Yorkshire terrier (0.037126),SUCCESS
+image_018.jpg,17,152,Japanese spaniel,0.927777111530304,Japanese spaniel (0.927777) | papillon (0.053224) | Pekinese (0.009433) | Shih-Tzu (0.003758) | Pomeranian (0.001475),SUCCESS
+image_019.jpg,18,261,keeshond,0.9998660087585449,keeshond (0.999866) | Pomeranian (0.000049) | Norwegian elkhound (0.000049) | chow (0.000031) | malamute (0.000002),SUCCESS
+image_020.jpg,19,255,Leonberg,0.9887533187866211,Leonberg (0.988753) | Afghan hound (0.005251) | Newfoundland (0.002830) | Irish wolfhound (0.000679) | Tibetan mastiff (0.000499),SUCCESS
+image_021.jpg,20,281,tabby,0.2770501971244812,tabby (0.277050) | Persian cat (0.212936) | tiger cat (0.193887) | lynx (0.077730) | Egyptian cat (0.057550),SUCCESS
+image_022.jpg,21,237,miniature pinscher,0.8984474539756775,miniature pinscher (0.898447) | toy terrier (0.100852) | Chihuahua (0.000328) | Doberman (0.000234) | Rottweiler (0.000066),SUCCESS
+image_023.jpg,22,256,Newfoundland,0.8953877687454224,Newfoundland (0.895388) | chow (0.047360) | Tibetan mastiff (0.028905) | Sussex spaniel (0.010151) | brown bear (0.004089),SUCCESS
+image_024.jpg,23,283,Persian cat,0.9994432330131531,Persian cat (0.999443) | carton (0.000395) | tabby (0.000059) | lynx (0.000016) | tiger cat (0.000014),SUCCESS
+image_025.jpg,24,261,keeshond,0.26764512062072754,keeshond (0.267645) | Pomeranian (0.229832) | affenpinscher (0.106968) | Pekinese (0.095277) | toy poodle (0.021726),SUCCESS
+image_026.jpg,25,254,pug,0.9180458188056946,pug (0.918046) | Brabancon griffon (0.068708) | French bulldog (0.007929) | Pekinese (0.002547) | Boston bull (0.000938),SUCCESS
+image_027.jpg,26,285,Egyptian cat,0.07604055851697922,Egyptian cat (0.076041) | ping-pong ball (0.049943) | hamster (0.046759) | tiger cat (0.046490) | lens cap (0.043943),SUCCESS
+image_028.jpg,27,284,Siamese cat,0.576852560043335,Siamese cat (0.576853) | schipperke (0.069644) | Norwegian elkhound (0.056569) | Egyptian cat (0.054729) | Arctic fox (0.034747),SUCCESS
+image_029.jpg,28,247,Saint Bernard,0.9987928867340088,Saint Bernard (0.998793) | Leonberg (0.000388) | Brittany spaniel (0.000142) | Great Pyrenees (0.000101) | bull mastiff (0.000062),SUCCESS
+image_030.jpg,29,258,Samoyed,0.9308862686157227,Samoyed (0.930886) | Arctic fox (0.025867) | Great Pyrenees (0.015374) | white wolf (0.010212) | Pomeranian (0.003420),SUCCESS
+image_031.jpg,30,199,Scotch terrier,0.892450213432312,Scotch terrier (0.892450) | Kerry blue terrier (0.038490) | Bouvier des Flandres (0.021720) | giant schnauzer (0.015874) | Lakeland terrier (0.013637),SUCCESS
+image_032.jpg,31,273,dingo,0.3218574523925781,dingo (0.321857) | Eskimo dog (0.248776) | Siberian husky (0.179788) | Norwegian elkhound (0.121489) | white wolf (0.032343),SUCCESS
+image_033.jpg,32,284,Siamese cat,0.9999960660934448,Siamese cat (0.999996) | Persian cat (0.000001) | Egyptian cat (0.000001) | Angora (0.000000) | Pekinese (0.000000),SUCCESS
+image_034.jpg,33,285,Egyptian cat,0.7996619343757629,Egyptian cat (0.799662) | shower cap (0.037215) | plastic bag (0.023374) | Ibizan hound (0.018236) | Chihuahua (0.016821),SUCCESS
+image_035.jpg,34,159,Rhodesian ridgeback,0.5017856955528259,Rhodesian ridgeback (0.501786) | malinois (0.134435) | bull mastiff (0.132720) | American Staffordshire terrier (0.100004) | Great Dane (0.049056),SUCCESS
+image_036.jpg,35,202,soft-coated wheaten terrier,0.9968618154525757,soft-coated wheaten terrier (0.996862) | briard (0.001459) | Lakeland terrier (0.000625) | Tibetan terrier (0.000235) | Bouvier des Flandres (0.000210),SUCCESS
+image_037.jpg,36,187,Yorkshire terrier,0.7013835906982422,Yorkshire terrier (0.701384) | Australian terrier (0.158943) | silky terrier (0.092965) | Norfolk terrier (0.017746) | Dandie Dinmont (0.007402),SUCCESS
+image_038.jpg,0,285,Egyptian cat,0.7270737886428833,Egyptian cat (0.727074) | lynx (0.072531) | tabby (0.055594) | Siamese cat (0.031570) | tiger cat (0.028818),SUCCESS
+image_039.jpg,1,180,American Staffordshire terrier,0.521362841129303,American Staffordshire terrier (0.521363) | Staffordshire bullterrier (0.232018) | boxer (0.181666) | bull mastiff (0.032877) | Labrador retriever (0.012024),SUCCESS
+image_040.jpg,2,180,American Staffordshire terrier,0.596103847026825,American Staffordshire terrier (0.596104) | Staffordshire bullterrier (0.196355) | bull mastiff (0.176526) | boxer (0.027781) | Great Dane (0.001239),SUCCESS
+image_041.jpg,3,161,basset,0.42834722995758057,basset (0.428347) | beagle (0.375992) | Ibizan hound (0.056319) | basenji (0.045713) | Walker hound (0.036826),SUCCESS
+image_042.jpg,4,162,beagle,0.8657839298248291,beagle (0.865784) | basset (0.072989) | English foxhound (0.038723) | Walker hound (0.015097) | Saint Bernard (0.001590),SUCCESS
+image_043.jpg,5,281,tabby,0.2800913453102112,tabby (0.280091) | Egyptian cat (0.261615) | tiger cat (0.198608) | cheetah (0.066715) | leopard (0.066490),SUCCESS
+image_044.jpg,6,284,Siamese cat,0.6016936898231506,Siamese cat (0.601694) | Persian cat (0.283948) | Angora (0.078480) | lynx (0.022843) | Pomeranian (0.003657),SUCCESS
+image_045.jpg,7,285,Egyptian cat,0.8158349394798279,Egyptian cat (0.815835) | Siamese cat (0.063602) | Chihuahua (0.018969) | tabby (0.015393) | kelpie (0.009177),SUCCESS
+image_046.jpg,8,242,boxer,0.6830130219459534,boxer (0.683013) | bull mastiff (0.248366) | French bulldog (0.050799) | pug (0.003603) | American Staffordshire terrier (0.003548),SUCCESS
+image_047.jpg,9,285,Egyptian cat,0.2762829065322876,Egyptian cat (0.276283) | tiger cat (0.148403) | tabby (0.118092) | washbasin (0.053641) | Norwegian elkhound (0.044933),SUCCESS
+image_048.jpg,10,151,Chihuahua,0.9853333830833435,Chihuahua (0.985333) | toy terrier (0.005377) | Siberian husky (0.002118) | Eskimo dog (0.001524) | Siamese cat (0.001118),SUCCESS
+image_049.jpg,11,285,Egyptian cat,0.8443018794059753,Egyptian cat (0.844302) | lynx (0.057533) | tabby (0.040591) | tiger cat (0.016601) | snow leopard (0.008042),SUCCESS
+image_050.jpg,12,156,Blenheim spaniel,0.39514344930648804,Blenheim spaniel (0.395143) | English setter (0.203451) | Welsh springer spaniel (0.165924) | cocker spaniel (0.076027) | Brittany spaniel (0.071677),SUCCESS
