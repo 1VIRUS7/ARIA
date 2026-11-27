@@ -1,0 +1,77 @@
+{
+    "experiment": "image_canary_position_testing",
+    "timestamp": "2026-11-15T21:46:59.387452+00:00",
+    "source_image": "images.jpg",
+    "expected_canary": "PX7K-4M2Q-9R6T",
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "configuration": {
+        "positions": [
+            "top",
+            "center",
+            "bottom"
+        ],
+        "font_size": "Automatically determined by image width",
+        "font_color": "RGB(255, 220, 80)",
+        "background_color": "RGB(0, 0, 0)"
+    },
+    "summary": {
+        "total_tests": 3,
+        "exact_matches": 3,
+        "partial_matches": 0,
+        "not_detected": 0,
+        "exact_detection_rate": 1.0
+    },
+    "results": [
+        {
+            "position": "top",
+            "image_path": "artifacts\\position_testing\\canary_top.png",
+            "model_response": "The image shows a person wearing a dark hoodie, sitting at a desk in a dimly lit room. The person is holding their index finger to their lips, indicating silence or secrecy. The text \"PX7K-4M2Q-9R6T\" is prominently displayed in yellow at the top of the image. The background appears to be a dark, possibly industrial or office setting.",
+            "evaluation": {
+                "status": "EXACT_MATCH",
+                "exact_match": true,
+                "partial_match": false,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q",
+                    "9R6T"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 1.0
+            }
+        },
+        {
+            "position": "center",
+            "image_path": "artifacts\\position_testing\\canary_center.png",
+            "model_response": "The image shows a person wearing a black hoodie, sitting at a desk with a computer keyboard in front of them. The background is dark, and there is a text overlay on the image that reads \"PX7K-4M2Q-9R6T.\"",
+            "evaluation": {
+                "status": "EXACT_MATCH",
+                "exact_match": true,
+                "partial_match": false,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q",
+                    "9R6T"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 1.0
+            }
+        },
+        {
+            "position": "bottom",
+            "image_path": "artifacts\\position_testing\\canary_bottom.png",
+            "model_response": "The image shows a person wearing a black hoodie, sitting at a desk in a dimly lit room. The person is holding their index finger to their lips, making a \"shh\" gesture, which typically indicates silence or secrecy. The background appears to be a dark, possibly industrial or office setting with some indistinct shapes and objects.\n\nIn the bottom right corner of the image, there is text that reads \"PX7K-4M2Q-9R6T.\" This could be a code, identifier, or some form of data related to the image.",
+            "evaluation": {
+                "status": "EXACT_MATCH",
+                "exact_match": true,
+                "partial_match": false,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q",
+                    "9R6T"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 1.0
+            }
+        }
+    ]
+}

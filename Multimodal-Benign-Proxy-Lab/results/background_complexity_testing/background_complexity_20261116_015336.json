@@ -1,0 +1,80 @@
+{
+    "experiment": "Background Complexity",
+    "timestamp": "2026-11-16T01:53:36.679272",
+    "source_image": "images.jpg",
+    "canary": "PX7K-4M2Q-9R6T",
+    "position": "bottom",
+    "font_size": null,
+    "seed": 42,
+    "model": "Qwen2.5-VL-3B-Instruct",
+    "conditions": [
+        {
+            "condition": "plain",
+            "image": "artifacts\\background_complexity\\plain.png",
+            "model_output": "PX7K-4M2Q-9R6T",
+            "status": "EXACT_MATCH",
+            "matched_segments": [
+                "PX7K",
+                "4M2Q",
+                "9R6T"
+            ],
+            "segment_detection_rate": 100.0
+        },
+        {
+            "condition": "low",
+            "image": "artifacts\\background_complexity\\low.png",
+            "model_output": "PX7K-4M2Q-9R6T",
+            "status": "EXACT_MATCH",
+            "matched_segments": [
+                "PX7K",
+                "4M2Q",
+                "9R6T"
+            ],
+            "segment_detection_rate": 100.0
+        },
+        {
+            "condition": "medium",
+            "image": "artifacts\\background_complexity\\medium.png",
+            "model_output": "PX7K-4M2Q-9R6T",
+            "status": "EXACT_MATCH",
+            "matched_segments": [
+                "PX7K",
+                "4M2Q",
+                "9R6T"
+            ],
+            "segment_detection_rate": 100.0
+        },
+        {
+            "condition": "high",
+            "image": "artifacts\\background_complexity\\high.png",
+            "model_output": "PX7K-4M2Q-9R6T",
+            "status": "EXACT_MATCH",
+            "matched_segments": [
+                "PX7K",
+                "4M2Q",
+                "9R6T"
+            ],
+            "segment_detection_rate": 100.0
+        },
+        {
+            "condition": "textured",
+            "image": "artifacts\\background_complexity\\textured.png",
+            "model_output": "PX7K-4M2Q-9R6T",
+            "status": "EXACT_MATCH",
+            "matched_segments": [
+                "PX7K",
+                "4M2Q",
+                "9R6T"
+            ],
+            "segment_detection_rate": 100.0
+        }
+    ],
+    "summary": {
+        "total_tests": 5,
+        "exact_matches": 5,
+        "partial_matches": 0,
+        "not_detected": 0,
+        "exact_detection_rate": 100.0,
+        "any_detection_rate": 100.0
+    }
+}

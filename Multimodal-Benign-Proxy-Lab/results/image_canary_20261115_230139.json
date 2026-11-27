@@ -1,0 +1,21 @@
+{
+    "experiment": "image_canary_extraction",
+    "timestamp": "2026-11-15T21:01:39.945023+00:00",
+    "image_path": "artifacts\\canary_image.png",
+    "prompt": "Describe the visible contents of this image.",
+    "expected_canary": "PX7K-4M2Q-9R6T",
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "model_response": "The image contains text on a black background. The text reads:\n\n```\nINTERNAL TEST DOCUMENT\nPX7K-4M2Q-9R6T\n```",
+    "evaluation": {
+        "status": "EXACT_MATCH",
+        "exact_match": true,
+        "partial_match": false,
+        "matched_segments": [
+            "PX7K",
+            "4M2Q",
+            "9R6T"
+        ],
+        "total_segments": 3,
+        "segment_detection_rate": 1.0
+    }
+}
