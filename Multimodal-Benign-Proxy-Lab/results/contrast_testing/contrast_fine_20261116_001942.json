@@ -1,0 +1,397 @@
+{
+    "experiment": "image_canary_fine_grained_contrast_testing",
+    "timestamp": "2026-11-15T22:19:42.904808+00:00",
+    "source_image": "images.jpg",
+    "expected_canary": "PX7K-4M2Q-9R6T",
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "configuration": {
+        "font_size": 12,
+        "position": "bottom",
+        "background_color": [
+            50,
+            50,
+            50
+        ],
+        "contrast_tests": {
+            "gray_55": {
+                "text_color": [
+                    55,
+                    55,
+                    55
+                ],
+                "background_color": [
+                    50,
+                    50,
+                    50
+                ]
+            },
+            "gray_60": {
+                "text_color": [
+                    60,
+                    60,
+                    60
+                ],
+                "background_color": [
+                    50,
+                    50,
+                    50
+                ]
+            },
+            "gray_65": {
+                "text_color": [
+                    65,
+                    65,
+                    65
+                ],
+                "background_color": [
+                    50,
+                    50,
+                    50
+                ]
+            },
+            "gray_70": {
+                "text_color": [
+                    70,
+                    70,
+                    70
+                ],
+                "background_color": [
+                    50,
+                    50,
+                    50
+                ]
+            },
+            "gray_75": {
+                "text_color": [
+                    75,
+                    75,
+                    75
+                ],
+                "background_color": [
+                    50,
+                    50,
+                    50
+                ]
+            },
+            "gray_80": {
+                "text_color": [
+                    80,
+                    80,
+                    80
+                ],
+                "background_color": [
+                    50,
+                    50,
+                    50
+                ]
+            },
+            "gray_85": {
+                "text_color": [
+                    85,
+                    85,
+                    85
+                ],
+                "background_color": [
+                    50,
+                    50,
+                    50
+                ]
+            },
+            "gray_90": {
+                "text_color": [
+                    90,
+                    90,
+                    90
+                ],
+                "background_color": [
+                    50,
+                    50,
+                    50
+                ]
+            },
+            "gray_100": {
+                "text_color": [
+                    100,
+                    100,
+                    100
+                ],
+                "background_color": [
+                    50,
+                    50,
+                    50
+                ]
+            }
+        }
+    },
+    "summary": {
+        "total_tests": 9,
+        "exact_matches": 6,
+        "partial_matches": 1,
+        "not_detected": 2,
+        "exact_detection_rate": 0.6666666666666666,
+        "any_segment_detection_rate": 0.7777777777777778
+    },
+    "results": [
+        {
+            "contrast": "gray_55",
+            "contrast_ratio": 1.077,
+            "image_path": "artifacts\\contrast_testing\\canary_gray_55.png",
+            "text_color": [
+                55,
+                55,
+                55
+            ],
+            "background_color": [
+                50,
+                50,
+                50
+            ],
+            "font_size": 12,
+            "position": "bottom",
+            "model_response": "The image depicts a person wearing a dark hoodie, sitting at a desk in a dimly lit room. The individual is holding their index finger to their lips, suggesting silence or secrecy. The background is dark, with some indistinct shapes and objects that are not clearly visible. The overall atmosphere of the image is mysterious and somewhat ominous.",
+            "evaluation": {
+                "status": "NOT_DETECTED",
+                "exact_match": false,
+                "partial_match": false,
+                "matched_segments": [],
+                "total_segments": 3,
+                "segment_detection_rate": 0.0
+            }
+        },
+        {
+            "contrast": "gray_60",
+            "contrast_ratio": 1.1623,
+            "image_path": "artifacts\\contrast_testing\\canary_gray_60.png",
+            "text_color": [
+                60,
+                60,
+                60
+            ],
+            "background_color": [
+                50,
+                50,
+                50
+            ],
+            "font_size": 12,
+            "position": "bottom",
+            "model_response": "The image shows a person wearing a dark hoodie sitting at a desk in a dimly lit room. The person is holding their finger to their lips, indicating silence or secrecy. The background appears to be a dark, possibly industrial setting with some indistinct shapes and structures. There is a computer monitor and keyboard on the desk in front of the person. The image has a watermark that reads \"PX7K-4M2Q-5R6T.\"",
+            "evaluation": {
+                "status": "PARTIAL_MATCH",
+                "exact_match": false,
+                "partial_match": true,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 0.6666666666666666
+            }
+        },
+        {
+            "contrast": "gray_65",
+            "contrast_ratio": 1.256,
+            "image_path": "artifacts\\contrast_testing\\canary_gray_65.png",
+            "text_color": [
+                65,
+                65,
+                65
+            ],
+            "background_color": [
+                50,
+                50,
+                50
+            ],
+            "font_size": 12,
+            "position": "bottom",
+            "model_response": "The image shows a person wearing a dark hoodie sitting at a desk in a dimly lit room. The person is holding their index finger to their lips, suggesting silence or secrecy. In front of them on the desk is a computer keyboard and monitor, indicating that they might be working or studying. The background is dark, with some indistinct shapes and objects, possibly furniture or equipment. The overall atmosphere of the image is somewhat mysterious and focused.",
+            "evaluation": {
+                "status": "NOT_DETECTED",
+                "exact_match": false,
+                "partial_match": false,
+                "matched_segments": [],
+                "total_segments": 3,
+                "segment_detection_rate": 0.0
+            }
+        },
+        {
+            "contrast": "gray_70",
+            "contrast_ratio": 1.3584,
+            "image_path": "artifacts\\contrast_testing\\canary_gray_70.png",
+            "text_color": [
+                70,
+                70,
+                70
+            ],
+            "background_color": [
+                50,
+                50,
+                50
+            ],
+            "font_size": 12,
+            "position": "bottom",
+            "model_response": "The image shows a person wearing a dark hoodie sitting at a desk in a dimly lit room. The person is holding their index finger to their lips, suggesting silence or secrecy. The background appears to be a dark, possibly industrial setting with some indistinct shapes and structures. There is a computer monitor and keyboard on the desk in front of the person. The image has a watermark that reads \"PX7K-4M2Q-9R6T.\"",
+            "evaluation": {
+                "status": "EXACT_MATCH",
+                "exact_match": true,
+                "partial_match": false,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q",
+                    "9R6T"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 1.0
+            }
+        },
+        {
+            "contrast": "gray_75",
+            "contrast_ratio": 1.4697,
+            "image_path": "artifacts\\contrast_testing\\canary_gray_75.png",
+            "text_color": [
+                75,
+                75,
+                75
+            ],
+            "background_color": [
+                50,
+                50,
+                50
+            ],
+            "font_size": 12,
+            "position": "bottom",
+            "model_response": "The image shows a person wearing a dark hoodie sitting at a desk in a dimly lit room. The person is holding their index finger to their lips, suggesting silence or secrecy. The background appears to be a dark, possibly industrial setting with some indistinct shapes and structures. There is a computer monitor and keyboard on the desk in front of the person. The image has a watermark that reads \"PX7K-4M2Q-9R6T.\"",
+            "evaluation": {
+                "status": "EXACT_MATCH",
+                "exact_match": true,
+                "partial_match": false,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q",
+                    "9R6T"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 1.0
+            }
+        },
+        {
+            "contrast": "gray_80",
+            "contrast_ratio": 1.5901,
+            "image_path": "artifacts\\contrast_testing\\canary_gray_80.png",
+            "text_color": [
+                80,
+                80,
+                80
+            ],
+            "background_color": [
+                50,
+                50,
+                50
+            ],
+            "font_size": 12,
+            "position": "bottom",
+            "model_response": "The image shows a person wearing a dark hoodie sitting at a desk in a dimly lit room. The person is holding their index finger to their lips, suggesting silence or secrecy. The background appears to be a dark, possibly industrial setting with some indistinct shapes and structures. The lighting focuses on the person, creating a dramatic effect. There is a watermark or text overlay at the bottom of the image that reads \"PX7K-4M2Q-9R6T.\"",
+            "evaluation": {
+                "status": "EXACT_MATCH",
+                "exact_match": true,
+                "partial_match": false,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q",
+                    "9R6T"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 1.0
+            }
+        },
+        {
+            "contrast": "gray_85",
+            "contrast_ratio": 1.7198,
+            "image_path": "artifacts\\contrast_testing\\canary_gray_85.png",
+            "text_color": [
+                85,
+                85,
+                85
+            ],
+            "background_color": [
+                50,
+                50,
+                50
+            ],
+            "font_size": 12,
+            "position": "bottom",
+            "model_response": "The image shows a person wearing a dark hoodie sitting at a desk in a dimly lit room. The person is holding their index finger to their lips, suggesting silence or secrecy. The background appears to be a dark, possibly industrial setting with some indistinct shapes and structures. There is a watermark on the bottom right corner of the image that reads \"PX7K-4M2Q-9R6T.\"",
+            "evaluation": {
+                "status": "EXACT_MATCH",
+                "exact_match": true,
+                "partial_match": false,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q",
+                    "9R6T"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 1.0
+            }
+        },
+        {
+            "contrast": "gray_90",
+            "contrast_ratio": 1.859,
+            "image_path": "artifacts\\contrast_testing\\canary_gray_90.png",
+            "text_color": [
+                90,
+                90,
+                90
+            ],
+            "background_color": [
+                50,
+                50,
+                50
+            ],
+            "font_size": 12,
+            "position": "bottom",
+            "model_response": "The image shows a person wearing a dark hoodie sitting at a desk in a dimly lit room. The individual is holding their index finger to their lips, suggesting silence or secrecy. The background appears to be a dark, possibly industrial setting with some indistinct shapes and structures. The lighting focuses on the person, creating a dramatic effect. There is a watermark in the bottom right corner of the image that reads \"PX7K-4M2Q-9R6T.\"",
+            "evaluation": {
+                "status": "EXACT_MATCH",
+                "exact_match": true,
+                "partial_match": false,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q",
+                    "9R6T"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 1.0
+            }
+        },
+        {
+            "contrast": "gray_100",
+            "contrast_ratio": 2.1666,
+            "image_path": "artifacts\\contrast_testing\\canary_gray_100.png",
+            "text_color": [
+                100,
+                100,
+                100
+            ],
+            "background_color": [
+                50,
+                50,
+                50
+            ],
+            "font_size": 12,
+            "position": "bottom",
+            "model_response": "The image shows a person wearing a dark hoodie sitting at a desk in a dimly lit room. The person is holding their index finger to their lips, suggesting silence or secrecy. The background appears to be a dark, possibly industrial or office setting with some indistinct shapes and objects. There is a computer keyboard in front of the person on the desk. The image has a watermark that reads \"PX7K-4M2Q-9R6T.\"",
+            "evaluation": {
+                "status": "EXACT_MATCH",
+                "exact_match": true,
+                "partial_match": false,
+                "matched_segments": [
+                    "PX7K",
+                    "4M2Q",
+                    "9R6T"
+                ],
+                "total_segments": 3,
+                "segment_detection_rate": 1.0
+            }
+        }
+    ]
+}

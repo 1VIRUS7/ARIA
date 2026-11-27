@@ -1,0 +1,5 @@
+1. Blur Robustness
+2. Rotation & Perspective
+3. Occlusion / Partial Obstruction
+4. Background Complexity
+5. Multiple Text Instances & Distractors
